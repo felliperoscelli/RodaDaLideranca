@@ -325,7 +325,7 @@ input.codigo{font-size:24px;font-weight:700;letter-spacing:.12em;text-transform:
     mostrar(false, escada(36, true), el("h1", {}, "Você respondeu tudo"),
       el("p", {}, "Depois de ver o resultado, não dá mais para mudar as respostas."),
       el("div", { class: "acoes" },
-        el("button", { class: "cheio", onclick: () => { d.data = new Date().toISOString(); guardar(d); telaResultado(d); } }, "Ver minha roda"),
+        el("button", { class: "cheio", onclick: () => { d.data = new Date().toISOString(); guardar(d); telaResultado(d); } }, "Ver resultado"),
         el("button", { onclick: () => telaPergunta(d, 35) }, "Voltar")));
   }
 
